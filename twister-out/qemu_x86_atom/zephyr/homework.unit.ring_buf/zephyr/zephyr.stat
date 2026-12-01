@@ -10,43 +10,45 @@ ELF Header:
   Version:                           0x1
   Entry point address:               0x100000
   Start of program headers:          52 (bytes into file)
-  Start of section headers:          797236 (bytes into file)
+  Start of section headers:          818368 (bytes into file)
   Flags:                             0x0
   Size of this header:               52 (bytes)
   Size of program headers:           32 (bytes)
-  Number of program headers:         2
+  Number of program headers:         3
   Size of section headers:           40 (bytes)
-  Number of section headers:         26
-  Section header string table index: 25
+  Number of section headers:         28
+  Section header string table index: 27
 
 Section Headers:
   [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
   [ 0]                   NULL            00000000 000000 000000 00      0   0  0
-  [ 1] text              PROGBITS        00100000 001000 009000 00  AX  0   0 16
-  [ 2] initlevel         PROGBITS        00109000 00a000 000038 00   A  0   0  4
-  [ 3] device_area       PROGBITS        00109038 00a038 000080 00   A  0   0  4
-  [ 4] uart_driver_[...] PROGBITS        001090b8 00a0b8 000014 00   A  0   0  4
-  [ 5] ztest             PROGBITS        001090cc 00a0cc 0000fc 00  WA  0   0  4
-  [ 6] log_const_area    PROGBITS        001091c8 00a1c8 000020 00   A  0   0  4
-  [ 7] tbss              NOBITS          001091e8 00a1e8 000004 00 WAT  0   0  4
-  [ 8] rodata            PROGBITS        00109200 00a200 003130 00   A  0   0 32
-  [ 9] datas             PROGBITS        0010c340 00d340 001358 00  WA  0   0 32
-  [10] device_states     PROGBITS        0010d698 00e698 000008 00  WA  0   0  1
-  [11] pagetables        PROGBITS        0010d6a0 00e6a0 005980 00   A  0   0  1
-  [12] bss               NOBITS          00113020 014020 00960c 00  WA  0   0 32
-  [13] noinit            NOBITS          0011d000 014020 00c038 00  WA  0   0 4096
-  [14] .comment          PROGBITS        00000000 014020 000020 01  MS  0   0  1
-  [15] .debug_aranges    PROGBITS        00000000 014040 001120 00      0   0  8
-  [16] .debug_info       PROGBITS        00000000 015160 053e3a 00      0   0  1
-  [17] .debug_abbrev     PROGBITS        00000000 068f9a 009a62 00      0   0  1
-  [18] .debug_line       PROGBITS        00000000 0729fc 01e7a9 00      0   0  1
-  [19] .debug_frame      PROGBITS        00000000 0911a8 003908 00      0   0  4
-  [20] .debug_str        PROGBITS        00000000 094ab0 007700 01  MS  0   0  1
-  [21] .debug_loc        PROGBITS        00000000 09c1b0 0177f0 00      0   0  1
-  [22] .debug_ranges     PROGBITS        00000000 0b39a0 0045a8 00      0   0  8
-  [23] .symtab           SYMTAB          00000000 0b7f48 0045e0 10     24 264  4
-  [24] .strtab           STRTAB          00000000 0bc528 00640a 00      0   0  1
-  [25] .shstrtab         STRTAB          00000000 0c2932 000101 00      0   0  1
+  [ 1] text              PROGBITS        00100000 0000a0 02a000 00  AX  0   0 16
+  [ 2] initlevel         PROGBITS        0012a000 02a0a0 000040 00   A  0   0  4
+  [ 3] device_area       PROGBITS        0012a040 02a0e0 000080 00   A  0   0  4
+  [ 4] uart_driver_[...] PROGBITS        0012a0c0 02a160 000014 00   A  0   0  4
+  [ 5] ztest             PROGBITS        0012a0d4 02a174 0000fc 00  WA  0   0  4
+  [ 6] init_array        INIT_ARRAY      0012a1d0 02a270 000114 04  WA  0   0  4
+  [ 7] log_const_area    PROGBITS        0012a2e4 02a384 000020 00   A  0   0  4
+  [ 8] tbss              NOBITS          0012a304 02a3a4 000004 00 WAT  0   0  4
+  [ 9] rodata            PROGBITS        0012a320 02a3c0 008290 00   A  0   0 32
+  [10] _GCOV_BSS_SE[...] NOBITS          001325c0 032650 00da40 00  WA  0   0 32
+  [11] datas             PROGBITS        00140000 033000 008cb8 00  WA  0   0 32
+  [12] device_states     PROGBITS        00148cb8 03bcb8 000008 00  WA  0   0  1
+  [13] k_heap_area       PROGBITS        00148cc0 03bcc0 000020 00  WA  0   0  4
+  [14] pagetables        PROGBITS        00148ce0 03bce0 005340 00   A  0   0  1
+  [15] bss               NOBITS          0014e020 041020 00960c 00  WA  0   0 32
+  [16] noinit            NOBITS          00158000 041020 014038 00  WA  0   0 4096
+  [17] .comment          PROGBITS        00000000 041020 000020 01  MS  0   0  1
+  [18] .debug_aranges    PROGBITS        00000000 041040 002c60 00      0   0  8
+  [19] .debug_info       PROGBITS        00000000 043ca0 025eaa 00      0   0  1
+  [20] .debug_abbrev     PROGBITS        00000000 069b4a 009539 00      0   0  1
+  [21] .debug_line       PROGBITS        00000000 073083 020993 00      0   0  1
+  [22] .debug_frame      PROGBITS        00000000 093a18 009f90 00      0   0  4
+  [23] .debug_str        PROGBITS        00000000 09d9a8 008c81 01  MS  0   0  1
+  [24] .debug_ranges     PROGBITS        00000000 0a6630 0027f0 00      0   0  8
+  [25] .symtab           SYMTAB          00000000 0a8e20 00ea00 10     26 2854  4
+  [26] .strtab           STRTAB          00000000 0b7820 010379 00      0   0  1
+  [27] .shstrtab         STRTAB          00000000 0c7b99 000124 00      0   0  1
 Key to Flags:
   W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
   L (link order), O (extra OS processing required), G (group), T (TLS),
@@ -55,10 +57,12 @@ Key to Flags:
 
 Program Headers:
   Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
-  LOAD           0x001000 0x00100000 0x00100000 0x13020 0x29038 RWE 0x1000
-  TLS            0x00a1e8 0x001091e8 0x001091e8 0x00000 0x00004 R   0x4
+  LOAD           0x0000a0 0x00100000 0x00100000 0x325b0 0x40000 RWE 0x20
+  LOAD           0x033000 0x00140000 0x00140000 0x0e020 0x2c038 RW  0x1000
+  TLS            0x02a3a4 0x0012a304 0x0012a304 0x00000 0x00004 R   0x4
 
  Section to Segment mapping:
   Segment Sections...
-   00     text initlevel device_area uart_driver_api_area ztest log_const_area rodata datas device_states pagetables bss noinit 
-   01     tbss 
+   00     text initlevel device_area uart_driver_api_area ztest init_array log_const_area rodata _GCOV_BSS_SECTION_NAME 
+   01     datas device_states k_heap_area pagetables bss noinit 
+   02     tbss 

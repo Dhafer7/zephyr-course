@@ -1,169 +1,37 @@
-2026-12-01 04:17:48,923 - twister - INFO - Using Ninja..
-2026-12-01 04:17:49,215 - twister - INFO - Zephyr version: v4.2.0
-2026-12-01 04:17:49,273 - twister - DEBUG - Running cmake script E:\Dhafer\IOMICO_zephyr_course_fundamental\deps\zephyr\cmake\verify-toolchain.cmake
-2026-12-01 04:17:49,286 - twister - DEBUG - Calling cmake: ['C:\\Program Files\\CMake\\bin\\cmake.EXE', '-DFORMAT=json', '-P', 'E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\cmake\\verify-toolchain.cmake']
-2026-12-01 04:17:50,370 - twister - DEBUG - Finished running E:\Dhafer\IOMICO_zephyr_course_fundamental\deps\zephyr\cmake\verify-toolchain.cmake
-2026-12-01 04:17:50,370 - twister - INFO - Using 'zephyr' toolchain.
-2026-12-01 04:17:53,482 - twister - DEBUG - Reading testsuite configuration files under E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\tests\ring_buf...
-2026-12-01 04:17:53,483 - twister - DEBUG - Found possible testsuite in E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\tests\ring_buf
-2026-12-01 04:17:53,487 - twister - DEBUG - No duplicates found.
-2026-12-01 04:17:53,487 - twister - DEBUG - platform filter: ['qemu_x86']
-2026-12-01 04:17:53,487 - twister - DEBUG -   vendor filter: []
-2026-12-01 04:17:53,487 - twister - DEBUG -     arch_filter: None
-2026-12-01 04:17:53,487 - twister - DEBUG -      tag_filter: None
-2026-12-01 04:17:53,487 - twister - DEBUG -     exclude_tag: None
-2026-12-01 04:17:53,487 - twister - DEBUG - Checking platform filter: ['qemu_x86']
-2026-12-01 04:17:53,487 - twister - INFO - Building initial testsuite list...
-2026-12-01 04:17:53,487 - twister - INFO - Writing JSON report E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\testplan.json
-2026-12-01 04:17:53,628 - twister - INFO - Adding tasks to the queue...
-2026-12-01 04:17:53,628 - twister - DEBUG - adding qemu_x86/atom\zephyr\homework.unit.ring_buf
-2026-12-01 04:17:53,925 - twister - INFO - Added initial list of jobs to queue
-2026-12-01 04:17:55,027 - twister - DEBUG - Running cmake on E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\tests\ring_buf for qemu_x86/atom
-2026-12-01 04:17:55,050 - twister - DEBUG - Calling cmake: ['C:\\Program Files\\CMake\\bin\\cmake.EXE', '-BE:\\Dhafer\\IOMICO_zephyr_course_fundamental\\zephyr-course\\twister-out\\qemu_x86_atom\\zephyr\\homework.unit.ring_buf', '-DTC_RUNID=2fcf4418def1cdff50e7ac165486f906', '-DTC_NAME=homework.unit.ring_buf', '-DCONFIG_COMPILER_WARNINGS_AS_ERRORS=y', '-DEXTRA_GEN_EDT_ARGS=--edtlib-Werror', '-GNinja', '-DPython3_EXECUTABLE=E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/.venv/Scripts/python.exe', '-DZEPHYR_TOOLCHAIN_VARIANT=zephyr', '-SE:\\Dhafer\\IOMICO_zephyr_course_fundamental\\zephyr-course\\tests\\ring_buf', '-DQEMU_PIPE=E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\zephyr-course\\twister-out\\qemu_x86_atom\\zephyr\\homework.unit.ring_buf\\qemu-fifo', '-DBOARD=qemu_x86/atom']
-2026-12-01 04:17:55,589 - twister - DEBUG - Launched 12 jobs
-2026-12-01 04:18:14,417 - twister - DEBUG - Finished running cmake E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\tests\ring_buf for qemu_x86/atom in 19.36 seconds
-2026-12-01 04:18:14,420 - twister - DEBUG - build test: qemu_x86/atom\zephyr\homework.unit.ring_buf
-2026-12-01 04:18:14,421 - twister - DEBUG - Building E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\tests\ring_buf for qemu_x86/atom
-2026-12-01 04:18:14,439 - twister - DEBUG - Running C:\Program Files\CMake\bin\cmake.EXE --build E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\qemu_x86_atom\zephyr\homework.unit.ring_buf
-2026-12-01 04:18:28,718 - twister - DEBUG - Finished building E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\tests\ring_buf for qemu_x86/atom in 14.28 seconds
-2026-12-01 04:18:28,719 - twister - DEBUG - Determine test cases for test instance: qemu_x86/atom\zephyr\homework.unit.ring_buf
-2026-12-01 04:18:28,719 - twister - DEBUG - Determine test cases for test suite: homework.unit.ring_buf
-2026-12-01 04:18:28,790 - twister - DEBUG - Test instance qemu_x86/atom\zephyr\homework.unit.ring_buf already has 8 testcase(s) known: [<TestCase homework.unit.ring_buf.ring_buf_push_pop.push_full_returns_enospc with None>, <TestCase homework.unit.ring_buf.ring_buf_init.reinit_clears_state with None>, <TestCase homework.unit.ring_buf.ring_buf_boundaries.peek_does_not_consume with None>, <TestCase homework.unit.ring_buf.ring_buf_boundaries.pop_null_returns_einval with None>, <TestCase homework.unit.ring_buf.ring_buf_init.fresh_state with None>, <TestCase homework.unit.ring_buf.ring_buf_push_pop.fifo_order with None>, <TestCase homework.unit.ring_buf.ring_buf_boundaries.is_full_after_fill with None>, <TestCase homework.unit.ring_buf.ring_buf_push_pop.single_push_pop with None>]
-2026-12-01 04:18:28,790 - twister - DEBUG - Detected 8 Ztest case(s): [homework.unit.ring_buf.ring_buf_boundaries.is_full_after_fill, homework.unit.ring_buf.ring_buf_boundaries.pop_null_returns_einval, homework.unit.ring_buf.ring_buf_boundaries.peek_does_not_consume, homework.unit.ring_buf.ring_buf_push_pop.push_full_returns_enospc, homework.unit.ring_buf.ring_buf_push_pop.fifo_order, homework.unit.ring_buf.ring_buf_push_pop.single_push_pop, homework.unit.ring_buf.ring_buf_init.reinit_clears_state, homework.unit.ring_buf.ring_buf_init.fresh_state] in E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\qemu_x86_atom\zephyr\homework.unit.ring_buf\zephyr\zephyr.elf
-2026-12-01 04:18:28,793 - twister - DEBUG - run test: qemu_x86/atom\zephyr\homework.unit.ring_buf
-2026-12-01 04:18:28,793 - twister - DEBUG - Reset instance status from 'passed' to None before run.
-2026-12-01 04:18:28,793 - twister - DEBUG - Running qemu_x86/atom\zephyr\homework.unit.ring_buf (qemu)
-2026-12-01 04:18:28,804 - twister - DEBUG - Spawning QEMUHandler Thread for qemu_x86/atom\zephyr\homework.unit.ring_buf
-2026-12-01 04:18:30,179 - twister - DEBUG - QEMU (44176): c[?7l[2J[0mSeaBIOS (version rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org)
-2026-12-01 04:18:30,477 - twister - DEBUG - QEMU (44176): Booting from ROM..
-2026-12-01 04:18:30,802 - twister - DEBUG - QEMU (44176): *** Booting Zephyr OS build v4.2.0 ***
-2026-12-01 04:18:31,017 - twister - DEBUG - QEMU (44176): Running TESTSUITE ring_buf_init
-2026-12-01 04:18:31,915 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:32,149 - twister - DEBUG - QEMU (44176): START - test_reinit_clears_state
-2026-12-01 04:18:32,149 - twister - DEBUG - QEMU (44176):  PASS - test_reinit_clears_state in 0.001 seconds
-2026-12-01 04:18:32,990 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:33,299 - twister - DEBUG - QEMU (44176): START - test_fresh_state
-2026-12-01 04:18:33,799 - twister - DEBUG - QEMU (44176):  PASS - test_fresh_state in 0.001 seconds
-2026-12-01 04:18:34,639 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:34,968 - twister - DEBUG - QEMU (44176): START - test_fresh_state
-2026-12-01 04:18:35,485 - twister - DEBUG - QEMU (44176):  PASS - test_fresh_state in 0.001 seconds
-2026-12-01 04:18:36,405 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:36,840 - twister - DEBUG - QEMU (44176): START - test_reinit_clears_state
-2026-12-01 04:18:37,506 - twister - DEBUG - QEMU (44176):  PASS - test_reinit_clears_state in 0.001 seconds
-2026-12-01 04:18:38,375 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:38,738 - twister - DEBUG - QEMU (44176): START - test_fresh_state
-2026-12-01 04:18:39,307 - twister - DEBUG - QEMU (44176):  PASS - test_fresh_state in 0.001 seconds
-2026-12-01 04:18:40,143 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:40,518 - twister - DEBUG - QEMU (44176): START - test_reinit_clears_state
-2026-12-01 04:18:40,804 - twister - DEBUG - QEMU (44176):  PASS - test_reinit_clears_state in 0.001 seconds
-2026-12-01 04:18:41,703 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:42,131 - twister - DEBUG - QEMU (44176): TESTSUITE ring_buf_init succeeded
-2026-12-01 04:18:42,499 - twister - DEBUG - QEMU (44176): Running TESTSUITE ring_buf_init
-2026-12-01 04:18:42,579 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:42,849 - twister - DEBUG - QEMU (44176): START - test_fresh_state
-2026-12-01 04:18:43,385 - twister - DEBUG - QEMU (44176):  PASS - test_fresh_state in 0.001 seconds
-2026-12-01 04:18:44,298 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:44,718 - twister - DEBUG - QEMU (44176): START - test_reinit_clears_state
-2026-12-01 04:18:45,367 - twister - DEBUG - QEMU (44176):  PASS - test_reinit_clears_state in 0.001 seconds
-2026-12-01 04:18:46,228 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:46,533 - twister - DEBUG - QEMU (44176): START - test_fresh_state
-2026-12-01 04:18:47,082 - twister - DEBUG - QEMU (44176):  PASS - test_fresh_state in 0.001 seconds
-2026-12-01 04:18:48,019 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:48,467 - twister - DEBUG - QEMU (44176): START - test_reinit_clears_state
-2026-12-01 04:18:49,080 - twister - DEBUG - QEMU (44176):  PASS - test_reinit_clears_state in 0.001 seconds
-2026-12-01 04:18:49,956 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:50,306 - twister - DEBUG - QEMU (44176): START - test_fresh_state
-2026-12-01 04:18:50,754 - twister - DEBUG - QEMU (44176):  PASS - test_fresh_state in 0.001 seconds
-2026-12-01 04:18:51,615 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:52,045 - twister - DEBUG - QEMU (44176): START - test_reinit_clears_state
-2026-12-01 04:18:52,683 - twister - DEBUG - QEMU (44176):  PASS - test_reinit_clears_state in 0.001 seconds
-2026-12-01 04:18:53,552 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:54,002 - twister - DEBUG - QEMU (44176): TESTSUITE ring_buf_init succeeded
-2026-12-01 04:18:54,389 - twister - DEBUG - QEMU (44176): Running TESTSUITE ring_buf_init
-2026-12-01 04:18:55,316 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:55,635 - twister - DEBUG - QEMU (44176): START - test_fresh_state
-2026-12-01 04:18:56,167 - twister - DEBUG - QEMU (44176):  PASS - test_fresh_state in 0.001 seconds
-2026-12-01 04:18:57,058 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:57,471 - twister - DEBUG - QEMU (44176): START - test_reinit_clears_state
-2026-12-01 04:18:58,178 - twister - DEBUG - QEMU (44176):  PASS - test_reinit_clears_state in 0.001 seconds
-2026-12-01 04:18:59,003 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:18:59,456 - twister - DEBUG - QEMU (44176): START - test_reinit_clears_state
-2026-12-01 04:19:00,134 - twister - DEBUG - QEMU (44176):  PASS - test_reinit_clears_state in 0.001 seconds
-2026-12-01 04:19:01,093 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:01,453 - twister - DEBUG - QEMU (44176): START - test_fresh_state
-2026-12-01 04:19:02,004 - twister - DEBUG - QEMU (44176):  PASS - test_fresh_state in 0.001 seconds
-2026-12-01 04:19:02,916 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:03,349 - twister - DEBUG - QEMU (44176): START - test_reinit_clears_state
-2026-12-01 04:19:04,007 - twister - DEBUG - QEMU (44176):  PASS - test_reinit_clears_state in 0.001 seconds
-2026-12-01 04:19:04,950 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:05,233 - twister - DEBUG - QEMU (44176): START - test_fresh_state
-2026-12-01 04:19:05,784 - twister - DEBUG - QEMU (44176):  PASS - test_fresh_state in 0.001 seconds
-2026-12-01 04:19:06,723 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:07,194 - twister - DEBUG - QEMU (44176): TESTSUITE ring_buf_init succeeded
-2026-12-01 04:19:07,644 - twister - DEBUG - QEMU (44176): Running TESTSUITE ring_buf_push_pop
-2026-12-01 04:19:08,549 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:08,924 - twister - DEBUG - QEMU (44176): START - test_single_push_pop
-2026-12-01 04:19:09,482 - twister - DEBUG - QEMU (44176):  PASS - test_single_push_pop in 0.001 seconds
-2026-12-01 04:19:10,368 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:10,833 - twister - DEBUG - QEMU (44176): START - test_push_full_returns_enospc
-2026-12-01 04:19:11,204 - twister - DEBUG - QEMU (44176): W: buffer full (capacity=4)
-2026-12-01 04:19:11,924 - twister - DEBUG - QEMU (44176):  PASS - test_push_full_returns_enospc in 0.001 seconds
-2026-12-01 04:19:12,798 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:13,111 - twister - DEBUG - QEMU (44176): START - test_fifo_order
-2026-12-01 04:19:13,602 - twister - DEBUG - QEMU (44176):  PASS - test_fifo_order in 0.001 seconds
-2026-12-01 04:19:14,445 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:14,850 - twister - DEBUG - QEMU (44176): START - test_single_push_pop
-2026-12-01 04:19:15,460 - twister - DEBUG - QEMU (44176):  PASS - test_single_push_pop in 0.001 seconds
-2026-12-01 04:19:15,711 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:15,850 - twister - DEBUG - QEMU (44176): START - test_fifo_order
-2026-12-01 04:19:16,407 - twister - DEBUG - QEMU (44176):  PASS - test_fifo_order in 0.001 seconds
-2026-12-01 04:19:17,273 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:17,811 - twister - DEBUG - QEMU (44176): START - test_push_full_returns_enospc
-2026-12-01 04:19:18,159 - twister - DEBUG - QEMU (44176): W: buffer full (capacity=4)
-2026-12-01 04:19:18,797 - twister - DEBUG - QEMU (44176):  PASS - test_push_full_returns_enospc in 0.001 seconds
-2026-12-01 04:19:19,536 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:19,845 - twister - DEBUG - QEMU (44176): START - test_single_push_pop
-2026-12-01 04:19:20,439 - twister - DEBUG - QEMU (44176):  PASS - test_single_push_pop in 0.001 seconds
-2026-12-01 04:19:21,242 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:21,554 - twister - DEBUG - QEMU (44176): START - test_fifo_order
-2026-12-01 04:19:22,043 - twister - DEBUG - QEMU (44176):  PASS - test_fifo_order in 0.001 seconds
-2026-12-01 04:19:22,856 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:23,295 - twister - DEBUG - QEMU (44176): START - test_push_full_returns_enospc
-2026-12-01 04:19:23,591 - twister - DEBUG - QEMU (44176): W: buffer full (capacity=4)
-2026-12-01 04:19:24,228 - twister - DEBUG - QEMU (44176):  PASS - test_push_full_returns_enospc in 0.001 seconds
-2026-12-01 04:19:25,039 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:25,405 - twister - DEBUG - QEMU (44176): TESTSUITE ring_buf_push_pop succeeded
-2026-12-01 04:19:25,757 - twister - DEBUG - QEMU (44176): Running TESTSUITE ring_buf_push_pop
-2026-12-01 04:19:26,484 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:26,805 - twister - DEBUG - QEMU (44176): START - test_fifo_order
-2026-12-01 04:19:27,283 - twister - DEBUG - QEMU (44176):  PASS - test_fifo_order in 0.001 seconds
-2026-12-01 04:19:28,120 - twister - DEBUG - QEMU (44176): ===================================================================
-2026-12-01 04:19:28,544 - twister - DEBUG - QEMU (44176): START - test_push_full_returns_enospc
-2026-12-01 04:19:28,809 - twister - DEBUG - QEMU (44176) complete with failed (timeout) after 60.003722190856934 seconds
-2026-12-01 04:19:28,809 - twister - DEBUG - Timed out while monitoring QEMU output
-2026-12-01 04:19:29,309 - twister - DEBUG - return code from QEMU (44176): 1
-2026-12-01 04:19:29,309 - twister - DEBUG - Expected suite names:['ring_buf_init', 'ring_buf_push_pop', 'ring_buf_boundaries']
-2026-12-01 04:19:29,309 - twister - DEBUG - Detected suite names:['ring_buf_init', 'ring_buf_push_pop']
-2026-12-01 04:19:29,309 - twister - DEBUG - run status: qemu_x86/atom\zephyr\homework.unit.ring_buf failed
-2026-12-01 04:19:29,309 - twister - ERROR - qemu_x86/atom             homework.unit.ring_buf                             [31mFAILED[39m: timeout
-2026-12-01 04:19:29,309 - twister - ERROR - see: [33mE:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\qemu_x86_atom\zephyr\homework.unit.ring_buf\handler.log[39m
-2026-12-01 04:19:29,379 - twister - INFO - 1 test scenarios (1 configurations) selected, 0 configurations filtered (0 by static filter, 0 at runtime).
-2026-12-01 04:19:29,379 - twister - INFO - [31m0 of 1[39m executed test configurations passed (0.00%), 0 built (not run), [31m1[39m failed, 0 errored, with no warnings in 100.46 seconds.
-2026-12-01 04:19:29,379 - twister - INFO - 4 of 8 executed test cases passed (50.00%), 3 blocked, 1 failed on 1 out of total 1115 platforms (0.09%).
-2026-12-01 04:19:29,379 - twister - INFO - [32m1[39m test configurations executed on platforms, [36m0[39m test configurations were only built.
-2026-12-01 04:19:29,379 - twister - INFO - Saving reports...
-2026-12-01 04:19:29,379 - twister - INFO - Writing JSON report E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\twister.json
-2026-12-01 04:19:29,389 - twister - INFO - Writing xunit report E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\twister.xml...
-2026-12-01 04:19:29,400 - twister - INFO - Writing xunit report E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\twister_report.xml...
-2026-12-01 04:19:29,402 - twister - INFO - -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-2026-12-01 04:19:29,402 - twister - INFO - The following issues were found (showing the top 10 items):
-2026-12-01 04:19:29,402 - twister - INFO - 1) homework.unit.ring_buf on qemu_x86/atom failed (timeout)
-2026-12-01 04:19:29,402 - twister - INFO - 
-2026-12-01 04:19:29,402 - twister - INFO - To rerun the tests, call twister using the following commandline:
-2026-12-01 04:19:29,402 - twister - INFO - west twister -p <PLATFORM> -s <TEST ID>, for example:
-2026-12-01 04:19:29,402 - twister - INFO - 
-2026-12-01 04:19:29,402 - twister - INFO - west twister -p qemu_x86/atom -s homework.unit.ring_buf
-2026-12-01 04:19:29,402 - twister - INFO - or with west:
-2026-12-01 04:19:29,402 - twister - INFO - west build -p -b qemu_x86/atom tests\ring_buf -T homework.unit.ring_buf
-2026-12-01 04:19:29,405 - twister - INFO - -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-2026-12-01 04:19:29,405 - twister - INFO - Run completed
+2026-12-01 05:31:02,506 - twister - INFO - Using Ninja..
+2026-12-01 05:31:02,782 - twister - INFO - Zephyr version: v4.2.0
+2026-12-01 05:31:02,845 - twister - DEBUG - Running cmake script E:\Dhafer\IOMICO_zephyr_course_fundamental\deps\zephyr\cmake\verify-toolchain.cmake
+2026-12-01 05:31:02,854 - twister - DEBUG - Calling cmake: ['C:\\Program Files\\CMake\\bin\\cmake.EXE', '-DFORMAT=json', '-P', 'E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\cmake\\verify-toolchain.cmake']
+2026-12-01 05:31:03,922 - twister - DEBUG - Finished running E:\Dhafer\IOMICO_zephyr_course_fundamental\deps\zephyr\cmake\verify-toolchain.cmake
+2026-12-01 05:31:03,922 - twister - INFO - Using 'zephyr' toolchain.
+2026-12-01 05:31:11,325 - twister - DEBUG - Reading testsuite configuration files under E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\tests\ring_buf...
+2026-12-01 05:31:11,326 - twister - DEBUG - Found possible testsuite in E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\tests\ring_buf
+2026-12-01 05:31:11,333 - twister - DEBUG - No duplicates found.
+2026-12-01 05:31:11,333 - twister - DEBUG - platform filter: ['native_sim']
+2026-12-01 05:31:11,334 - twister - DEBUG -   vendor filter: []
+2026-12-01 05:31:11,334 - twister - DEBUG -     arch_filter: None
+2026-12-01 05:31:11,334 - twister - DEBUG -      tag_filter: None
+2026-12-01 05:31:11,334 - twister - DEBUG -     exclude_tag: None
+2026-12-01 05:31:11,334 - twister - DEBUG - Checking platform filter: ['native_sim']
+2026-12-01 05:31:11,334 - twister - INFO - Building initial testsuite list...
+2026-12-01 05:31:11,334 - twister - INFO - Writing JSON report E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\testplan.json
+2026-12-01 05:31:11,482 - twister - INFO - Adding tasks to the queue...
+2026-12-01 05:31:11,482 - twister - INFO - Added initial list of jobs to queue
+2026-12-01 05:31:13,448 - twister - DEBUG - Launched 12 jobs
+2026-12-01 05:31:14,654 - twister - INFO - 1 test scenarios (1 configurations) selected, 1 configurations filtered (1 by static filter, 0 at runtime).
+2026-12-01 05:31:14,654 - twister - INFO - [32m0 of 0[39m executed test configurations passed (0.00%), 0 built (not run), 0 failed, 0 errored, with no warnings in 12.16 seconds.
+2026-12-01 05:31:14,654 - twister - INFO - 0 of 0 executed test cases passed (0.00%) on 0 out of total 1115 platforms (0.00%).
+2026-12-01 05:31:14,654 - twister - INFO - [32m0[39m test configurations executed on platforms, [36m0[39m test configurations were only built.
+2026-12-01 05:31:14,945 - twister - DEBUG - Select gcovr as the coverage tool...
+2026-12-01 05:31:14,945 - twister - DEBUG - Using gcov tool: gcov
+2026-12-01 05:31:14,945 - twister - DEBUG - Running: gcovr -r E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\app\modules\ring_buf --gcov-ignore-parse-errors=negative_hits.warn_once_per_file --gcov-executable gcov -e tests/* -e .*generated.* -e .*/tests/.* -e .*/samples/.* --exclude-branches-by-pattern (^\s*LOG_(?:HEXDUMP_)?(?:DBG|INF|WRN|ERR)\(.*)|(^\s*__ASSERT(?:_EVAL|_NO_MSG|_POST_ACTION)?\(.*) -v --merge-mode-functions=separate --json -o E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\coverage.json E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out
+2026-12-01 05:31:15,218 - twister - DEBUG - Running: gcovr -r E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\app\modules\ring_buf -v --merge-mode-functions=separate --gcov-executable gcov -f tests/ztest -e tests/ztest/test/* --json -o E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\ztest.json E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out
+2026-12-01 05:31:15,502 - twister - DEBUG - Coverage collected 2 reports from: E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out
+2026-12-01 05:31:15,502 - twister - DEBUG - Running: gcovr -r E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\app\modules\ring_buf -v --merge-mode-functions=separate --html E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\coverage\index.html --html-details --add-tracefile E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\coverage.json --add-tracefile E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\ztest.json --json-summary-pretty --json-summary E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\coverage_summary.json
+2026-12-01 05:31:16,192 - twister - INFO - HTML report generated: E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\coverage\index.html
+2026-12-01 05:31:16,192 - twister - DEBUG - All coverage data processed: True
+2026-12-01 05:31:16,192 - twister - INFO - Saving reports...
+2026-12-01 05:31:16,192 - twister - INFO - Writing JSON report E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\twister.json
+2026-12-01 05:31:16,192 - twister - INFO - Writing xunit report E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\twister.xml...
+2026-12-01 05:31:16,208 - twister - INFO - Writing xunit report E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\twister_report.xml...
+2026-12-01 05:31:16,209 - twister - INFO - Run completed
