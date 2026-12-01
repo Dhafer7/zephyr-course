@@ -1,0 +1,2 @@
+# Load Sysbuild board Kconfig descriptions.
+osource "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/boards/qemu/x86/Kconfig.sysbuild"
