@@ -1,0 +1,51 @@
+Running: gcovr -r E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\app\modules\ring_buf --gcov-ignore-parse-errors=negative_hits.warn_once_per_file --gcov-executable E:\Dhafer\IOMICO_zephyr_course_fundamental\deps\zephyr\zephyr-sdk-0.16.5\x86_64-zephyr-elf\bin\x86_64-zephyr-elf-gcov.exe -e tests/* -e .*generated.* -e .*/tests/.* -e .*/samples/.* --exclude-branches-by-pattern (^\s*LOG_(?:HEXDUMP_)?(?:DBG|INF|WRN|ERR)\(.*)|(^\s*__ASSERT(?:_EVAL|_NO_MSG|_POST_ACTION)?\(.*) -v --merge-mode-functions=separate --json -o E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\coverage.json E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out
+(DEBUG) gcovr version 8.8
+(DEBUG) File system is case insensitive.
+(DEBUG) Filters for --filter: (1)
+(DEBUG)  - DirectoryPrefixFilter(E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr\-course/app/modules/ring_buf/)
+(DEBUG) Filters for --exclude: (4)
+(DEBUG)  - RelativeFilter(tests/* root=E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course)
+(DEBUG)  - RelativeFilter(.*generated.* root=E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course)
+(DEBUG)  - RelativeFilter(.*/tests/.* root=E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course)
+(DEBUG)  - RelativeFilter(.*/samples/.* root=E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course)
+(DEBUG) Filters for --include: (0)
+(DEBUG) Filters for --gcov-filter: (1)
+(DEBUG)  - AlwaysMatchFilter()
+(DEBUG) Filters for --gcov-exclude: (0)
+(DEBUG) Filters for --exclude-directory: (0)
+(DEBUG) Filters for --trace-include: (0)
+(DEBUG) Filters for --trace-exclude: (0)
+(DEBUG) Patterns for --exclude-function: (0)
+(DEBUG) Patterns for --exclude-lines-by-pattern: (0)
+(DEBUG) Patterns for --exclude-branches-by-pattern: (1)
+(DEBUG)  - re.compile('(^\\s*LOG_(?:HEXDUMP_)?(?:DBG|INF|WRN|ERR)\\(.*)|(^\\s*__ASSERT(?:_EVAL|_NO_MSG|_POST_ACTION)?\\(.*)')
+(INFO) Reading coverage data...
+(DEBUG) Scanning directory twister-out for gcda/gcno files...
+(DEBUG) Found 162 files (and will process 93)
+(DEBUG) Using 1 workers.
+(DEBUG) Pool started with 1 threads
+(DEBUG) Check if E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\qemu_x86_atom\zephyr\homework.unit.ring_buf\CMakeFiles\app.dir\E_\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\app\modules\ring_buf\src\ring_buf.c.gcda is included (trace)...
+(DEBUG)   No filter matched.
+(DEBUG) --> File is excluded.
+(ERROR) Traceback (most recent call last):
+  File "E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\.venv\lib\site-packages\gcovr\formats\gcov\workers.py", line 92, in worker
+    work(*args, **kwargs)
+  File "E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\.venv\lib\site-packages\gcovr\formats\gcov\read.py", line 586, in process_datafile
+    done = run_gcov_and_process_files(
+  File "E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\.venv\lib\site-packages\gcovr\formats\gcov\read.py", line 941, in run_gcov_and_process_files
+    gcov_cmd.identify_and_cache_capabilities()
+  File "E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\.venv\lib\site-packages\gcovr\formats\gcov\read.py", line 722, in identify_and_cache_capabilities
+    if self.__check_gcov_help_content("--json-format"):
+  File "E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\.venv\lib\site-packages\gcovr\formats\gcov\read.py", line 796, in __check_gcov_help_content
+    return option in self.__get_help_output()
+  File "E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\.venv\lib\site-packages\gcovr\formats\gcov\read.py", line 762, in __get_help_output
+    gcov_process = self.__get_gcov_process(
+  File "E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\.venv\lib\site-packages\gcovr\formats\gcov\read.py", line 820, in __get_gcov_process
+    return subprocess.Popen(  # nosec: B603  # noqa: S603
+  File "C:\Python310\lib\subprocess.py", line 966, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Python310\lib\subprocess.py", line 1435, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+FileNotFoundError: [WinError 2] Le fichier spécifié est introuvable
+
+(ERROR) Error occurred while reading reports: Worker thread raised exception, workers canceled.

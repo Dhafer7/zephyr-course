@@ -348,6 +348,9 @@ IMGTOOL:FILEPATH=IMGTOOL-NOTFOUND
 //Path to a program.
 OPENOCD:FILEPATH=OPENOCD-NOTFOUND
 
+//No help, variable specified on the command line.
+OVERLAY_CONFIG:UNINITIALIZED=E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\twister-out\qemu_x86_atom\zephyr\homework.unit.ring_buf\twister\testsuite_extra.conf
+
 //Path to a program.
 PAHOLE:FILEPATH=PAHOLE-NOTFOUND
 
@@ -373,7 +376,7 @@ SOC_FULL_DIR:PATH=E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/soc/int
 TC_NAME:UNINITIALIZED=homework.unit.ring_buf
 
 //No help, variable specified on the command line.
-TC_RUNID:UNINITIALIZED=2a2f5624d5e3735b02cd8d21e0f5acb8
+TC_RUNID:UNINITIALIZED=be0d7e1f7814f0c5eed987f0d8bbe4f8
 
 //True if toolchain supports newlib
 TOOLCHAIN_HAS_NEWLIB:BOOL=ON
@@ -548,7 +551,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=74
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=75
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
