@@ -28,9 +28,9 @@ ZTEST_SUITE(calculator_last_result, NULL, NULL, before, NULL, NULL);
 
 ZTEST(calculator_last_result, test_no_result_before_first_op)
 {
-	int result;
+	int ret;
 
-	zassert_equal(calculator_get_last_result(&result), -ENODATA,
+	zassert_equal(calculator_get_last_result(&ret), -ENODATA,
 		      "No cached result before first operation");
 }
 

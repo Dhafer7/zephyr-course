@@ -1,0 +1,49 @@
+cmake:
+  application:
+    configuration-dir: 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/tests/ring_buf'
+    source-dir: 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/tests/ring_buf'
+  board:
+    name: 'qemu_x86'
+    path:
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/boards/qemu/x86'
+    qualifiers: 'atom'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/bindings'
+    files:
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/boards/qemu/x86/qemu_x86.dts'
+    include-dirs:
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/modules/hal/nxp/dts'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/modules/hal/stm32/dts'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/include'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/include/zephyr'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/common'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/vendor'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/rx'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/x86'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/xtensa'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/sparc'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/riscv'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/posix'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/arm64'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/arm'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/arc'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts'
+  kconfig:
+    extra-user-files:
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/twister-out/qemu_x86_atom/zephyr/homework.unit.ring_buf/twister/testsuite_extra.conf'
+    files:
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/boards/qemu/x86/qemu_x86_defconfig'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/tests/ring_buf/prj.conf'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/twister-out/qemu_x86_atom/zephyr/homework.unit.ring_buf/twister/testsuite_extra.conf'
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/twister-out/qemu_x86_atom/zephyr/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+    user-files:
+     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/tests/ring_buf/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5'
+  zephyr:
+    version: '4.2.0'
+    zephyr-base: 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr'
+version: '0.1.0'

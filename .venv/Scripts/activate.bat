@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=E:\Dhafer\IOMICO zephyr course fundamental\zephyr-course\.venv
+set VIRTUAL_ENV=E:\Dhafer\IOMICO_zephyr_course_fundamental\zephyr-course\.venv
 
 if not defined PROMPT set PROMPT=$P$G
 
