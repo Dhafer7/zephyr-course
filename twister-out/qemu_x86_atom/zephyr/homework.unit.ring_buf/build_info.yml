@@ -31,12 +31,9 @@ cmake:
      - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts/arc'
      - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/dts'
   kconfig:
-    extra-user-files:
-     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/twister-out/qemu_x86_atom/zephyr/homework.unit.ring_buf/twister/testsuite_extra.conf'
     files:
      - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/boards/qemu/x86/qemu_x86_defconfig'
      - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/tests/ring_buf/prj.conf'
-     - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/twister-out/qemu_x86_atom/zephyr/homework.unit.ring_buf/twister/testsuite_extra.conf'
      - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/twister-out/qemu_x86_atom/zephyr/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
     user-files:
      - 'E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/tests/ring_buf/prj.conf'

@@ -178,8 +178,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find_package-v1"
     backtrace:
@@ -325,8 +324,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -415,8 +413,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -481,8 +478,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/.venv/Scripts/ccache.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/zephyr-course/.venv/Scripts/ccache.exe"
@@ -610,12 +606,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/ccache.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/ccache.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/ccache"
-      - "C:/Program Files/qemu/ccache.com"
-      - "C:/Program Files/qemu/ccache.exe"
-      - "C:/Program Files/qemu/ccache"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/ccache.com"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/ccache.exe"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/ccache"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/ccache.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/ccache.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/ccache"
     found: false
     search_context:
       ENV{PATH}:
@@ -667,8 +660,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find_package-v1"
     backtrace:
@@ -811,8 +803,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -881,8 +872,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/gperf.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/gperf.exe"
@@ -1058,8 +1048,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -1128,8 +1117,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/openocd.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/openocd.exe"
@@ -1266,12 +1254,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/openocd.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/openocd.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/openocd"
-      - "C:/Program Files/qemu/openocd.com"
-      - "C:/Program Files/qemu/openocd.exe"
-      - "C:/Program Files/qemu/openocd"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/openocd.com"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/openocd.exe"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/openocd"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/openocd.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/openocd.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/openocd"
     found: false
     search_context:
       CMAKE_PREFIX_PATH:
@@ -1325,8 +1310,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -1395,8 +1379,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/bossac.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/bossac.exe"
@@ -1533,12 +1516,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/bossac.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/bossac.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/bossac"
-      - "C:/Program Files/qemu/bossac.com"
-      - "C:/Program Files/qemu/bossac.exe"
-      - "C:/Program Files/qemu/bossac"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/bossac.com"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/bossac.exe"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/bossac"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/bossac.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/bossac.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/bossac"
     found: false
     search_context:
       CMAKE_PREFIX_PATH:
@@ -1592,8 +1572,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -1664,8 +1643,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/imgtool.py.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/imgtool.py.exe"
@@ -1943,18 +1921,12 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/imgtool.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/imgtool.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/imgtool"
-      - "C:/Program Files/qemu/imgtool.py.com"
-      - "C:/Program Files/qemu/imgtool.py.exe"
-      - "C:/Program Files/qemu/imgtool.py"
-      - "C:/Program Files/qemu/imgtool.com"
-      - "C:/Program Files/qemu/imgtool.exe"
-      - "C:/Program Files/qemu/imgtool"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/imgtool.py.com"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/imgtool.py.exe"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/imgtool.py"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/imgtool.com"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/imgtool.exe"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/imgtool"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/imgtool.py.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/imgtool.py.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/imgtool.py"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/imgtool.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/imgtool.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/imgtool"
     found: false
     search_context:
       CMAKE_PREFIX_PATH:
@@ -2008,8 +1980,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -2078,8 +2049,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/winpty.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/winpty.exe"
@@ -2216,12 +2186,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/winpty.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/winpty.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/winpty"
-      - "C:/Program Files/qemu/winpty.com"
-      - "C:/Program Files/qemu/winpty.exe"
-      - "C:/Program Files/qemu/winpty"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/winpty.com"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/winpty.exe"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/winpty"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/winpty.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/winpty.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/winpty"
     found: false
     search_context:
       CMAKE_PREFIX_PATH:
@@ -2275,8 +2242,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -2357,8 +2323,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -2439,8 +2404,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -2509,8 +2473,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/dtc.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/dtc.exe"
@@ -2689,8 +2652,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -2771,8 +2733,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -2853,8 +2814,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -2935,8 +2895,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -3017,8 +2976,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -3099,8 +3057,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -3181,8 +3138,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -3263,8 +3219,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -3345,8 +3300,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -3427,8 +3381,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -3509,8 +3462,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -3591,8 +3543,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -3673,8 +3624,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "message-v1"
     backtrace:
@@ -3757,8 +3707,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/ninja-build.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/ninja-build.exe"
@@ -4168,8 +4117,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -4252,8 +4200,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "message-v1"
     backtrace:
@@ -4349,7 +4296,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-dlltool.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-dlltool.exe"
@@ -4480,9 +4427,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-dlltool.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-dlltool.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-dlltool"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-dlltool.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-dlltool.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-dlltool"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-dlltool.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-dlltool.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-dlltool"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/dlltool.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/dlltool.exe"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/dlltool"
@@ -4633,8 +4580,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -4703,7 +4649,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-addr2line.com"
     found: "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-addr2line.exe"
@@ -4759,8 +4705,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -4829,7 +4774,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-tapi.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-tapi.exe"
@@ -4960,9 +4905,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-tapi.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-tapi.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-tapi"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-tapi.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-tapi.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-tapi"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-tapi.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-tapi.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-tapi"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/tapi.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/tapi.exe"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/tapi"
@@ -5092,9 +5037,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi"
-      - "C:/Program Files/qemu/tapi.com"
-      - "C:/Program Files/qemu/tapi.exe"
-      - "C:/Program Files/qemu/tapi"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/tapi.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/tapi.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/tapi"
     found: false
     search_context:
       CMAKE_PREFIX_PATH:
@@ -5148,8 +5093,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -5220,7 +5164,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-12.2.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-12.2.exe"
@@ -5351,9 +5295,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12.2.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12.2.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12.2"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12.2.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12.2.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12.2"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12.2.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12.2.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12.2"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-12.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-12.exe"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-12"
@@ -5483,9 +5427,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar12.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar12.exe"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar12"
@@ -5615,9 +5559,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar12.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar12.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar12"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar12.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar12.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar12"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar12.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar12.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar12"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar.com"
     found: "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar.exe"
     search_context:
@@ -5672,8 +5616,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -5744,7 +5687,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-12.2.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-12.2.exe"
@@ -5875,9 +5818,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12.2.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12.2.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12.2"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12.2.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12.2.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12.2"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12.2.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12.2.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12.2"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-12.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-12.exe"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-12"
@@ -6007,9 +5950,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib12.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib12.exe"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib12"
@@ -6139,9 +6082,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib12.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib12.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib12"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib12.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib12.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib12"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib12.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib12.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib12"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib.com"
     found: "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib.exe"
     search_context:
@@ -6196,8 +6139,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -6280,8 +6222,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "message-v1"
     backtrace:
@@ -6379,7 +6320,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-12.2.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-12.2.exe"
@@ -6510,9 +6451,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12.2.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12.2.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12.2"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12.2.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12.2.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12.2"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12.2.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12.2.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12.2"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-12.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-12.exe"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-12"
@@ -6642,9 +6583,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-12"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-12"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-12"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar12.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar12.exe"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar12"
@@ -6774,9 +6715,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar12.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar12.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar12"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar12.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar12.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar12"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar12.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar12.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar12"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar.com"
     found: "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar.exe"
     search_context:
@@ -6831,8 +6772,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -6903,7 +6843,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-12.2.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-12.2.exe"
@@ -7034,9 +6974,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12.2.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12.2.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12.2"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12.2.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12.2.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12.2"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12.2.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12.2.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12.2"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-12.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-12.exe"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-12"
@@ -7166,9 +7106,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-12"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-12"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-12"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib12.com"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib12.exe"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib12"
@@ -7298,9 +7238,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib12.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib12.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib12"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib12.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib12.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib12"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib12.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib12.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib12"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib.com"
     found: "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib.exe"
     search_context:
@@ -7355,8 +7295,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
   -
     kind: "find-v1"
     backtrace:
@@ -7437,8 +7376,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
       CMAKE_SYSTEM_PROGRAM_PATH:
         - "/bin"
@@ -7529,7 +7467,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
       - "/bin/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ar-.com"
@@ -7661,9 +7599,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-"
       - "/bin/x86_64-zephyr-elf-gcc-ar-.com"
       - "/bin/x86_64-zephyr-elf-gcc-ar-.exe"
       - "/bin/x86_64-zephyr-elf-gcc-ar-"
@@ -7796,9 +7734,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ar-"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ar-"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ar-"
       - "/bin/x86_64-zephyr-elf-gcc-ar-.com"
       - "/bin/x86_64-zephyr-elf-gcc-ar-.exe"
       - "/bin/x86_64-zephyr-elf-gcc-ar-"
@@ -7856,8 +7794,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
       CMAKE_SYSTEM_PROGRAM_PATH:
         - "/bin"
@@ -7931,7 +7868,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
       - "/bin/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/x86_64-zephyr-elf-gcc-ranlib-.com"
@@ -8063,9 +8000,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-"
       - "/bin/x86_64-zephyr-elf-gcc-ranlib-.com"
       - "/bin/x86_64-zephyr-elf-gcc-ranlib-.exe"
       - "/bin/x86_64-zephyr-elf-gcc-ranlib-"
@@ -8198,9 +8135,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/x86_64-zephyr-elf-gcc-ranlib-"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-.com"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-.exe"
-      - "C:/Program Files/qemu/x86_64-zephyr-elf-gcc-ranlib-"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/x86_64-zephyr-elf-gcc-ranlib-"
       - "/bin/x86_64-zephyr-elf-gcc-ranlib-.com"
       - "/bin/x86_64-zephyr-elf-gcc-ranlib-.exe"
       - "/bin/x86_64-zephyr-elf-gcc-ranlib-"
@@ -8258,8 +8195,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
       CMAKE_SYSTEM_PROGRAM_PATH:
         - "/bin"
@@ -8328,8 +8264,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
       - "/bin/"
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/scripts/build/"
     searched_directories:
@@ -8468,12 +8403,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gen_kobject_list.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gen_kobject_list.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gen_kobject_list"
-      - "C:/Program Files/qemu/gen_kobject_list.com"
-      - "C:/Program Files/qemu/gen_kobject_list.exe"
-      - "C:/Program Files/qemu/gen_kobject_list"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/gen_kobject_list.com"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/gen_kobject_list.exe"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/gen_kobject_list"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/gen_kobject_list.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/gen_kobject_list.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/gen_kobject_list"
       - "/bin/gen_kobject_list.com"
       - "/bin/gen_kobject_list.exe"
       - "/bin/gen_kobject_list"
@@ -8615,12 +8547,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gen_kobject_list.py.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gen_kobject_list.py.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gen_kobject_list.py"
-      - "C:/Program Files/qemu/gen_kobject_list.py.com"
-      - "C:/Program Files/qemu/gen_kobject_list.py.exe"
-      - "C:/Program Files/qemu/gen_kobject_list.py"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/gen_kobject_list.py.com"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/gen_kobject_list.py.exe"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/gen_kobject_list.py"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/gen_kobject_list.py.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/gen_kobject_list.py.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/gen_kobject_list.py"
       - "/bin/gen_kobject_list.py.com"
       - "/bin/gen_kobject_list.py.exe"
       - "/bin/gen_kobject_list.py"
@@ -8679,8 +8608,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
       CMAKE_SYSTEM_PROGRAM_PATH:
         - "/bin"
@@ -8759,8 +8687,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
       CMAKE_SYSTEM_PROGRAM_PATH:
         - "/bin"
@@ -8827,8 +8754,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
       - "/bin/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/puncover.com"
@@ -8966,12 +8892,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/puncover.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/puncover.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/puncover"
-      - "C:/Program Files/qemu/puncover.com"
-      - "C:/Program Files/qemu/puncover.exe"
-      - "C:/Program Files/qemu/puncover"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/puncover.com"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/puncover.exe"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/puncover"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/puncover.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/puncover.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/puncover"
       - "/bin/puncover.com"
       - "/bin/puncover.exe"
       - "/bin/puncover"
@@ -9028,8 +8951,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
       CMAKE_SYSTEM_PROGRAM_PATH:
         - "/bin"
@@ -9096,8 +9018,7 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe/"
       - "C:/Program Files/7-Zip/"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Program Files/qemu/"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
       - "/bin/"
     searched_directories:
       - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/sysroots/AMD64-pokysdk-linux/usr/bin/pahole.com"
@@ -9235,12 +9156,9 @@ events:
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/pahole.com"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/pahole.exe"
       - "C:/Users/DHAFER/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/pahole"
-      - "C:/Program Files/qemu/pahole.com"
-      - "C:/Program Files/qemu/pahole.exe"
-      - "C:/Program Files/qemu/pahole"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/pahole.com"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/pahole.exe"
-      - "E:/Dhafer/IOMICO_zephyr_course_fundamental/deps/zephyr/zephyr-sdk-0.16.5/x86_64-zephyr-elf/bin/pahole"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/pahole.com"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/pahole.exe"
+      - "C:/Users/DHAFER/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/pahole"
       - "/bin/pahole.com"
       - "/bin/pahole.exe"
       - "/bin/pahole"
@@ -9297,8 +9215,7 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
       CMAKE_SYSTEM_PROGRAM_PATH:
         - "/bin"
@@ -9505,7 +9422,6 @@ events:
         - "C:\\Users\\DHAFER\\AppData\\Local\\Microsoft\\WinGet\\Packages\\JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe"
         - "C:\\Program Files\\7-Zip"
         - "C:\\Users\\DHAFER\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Program Files\\qemu"
-        - "E:\\Dhafer\\IOMICO_zephyr_course_fundamental\\deps\\zephyr\\zephyr-sdk-0.16.5\\x86_64-zephyr-elf\\bin"
+        - "c:\\Users\\DHAFER\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
 ...
